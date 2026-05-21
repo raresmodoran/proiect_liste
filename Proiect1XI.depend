@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1702938375 source:c:\users\admin\desktop\proiect1xi\main.cpp
+	<iostream>
+	<conio.h>
+	<stdlib.h>
+	<windows.h>
+	<cstdlib>
+
